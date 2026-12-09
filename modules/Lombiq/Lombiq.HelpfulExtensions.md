@@ -2,9 +2,9 @@
 title: Lombiq Helpful Extensions
 slug: Lombiq.HelpfulExtensions
 description:
-  A collection of independent Orchard Core extensions in their own features: content types and widgets, migration code
+  "A collection of independent Orchard Core extensions in their own features: content types and widgets, migration code
   generation, shape tracing, Liquid tags, shortcodes, email templates, icon libraries, Orchard 1 recipe migration and
-  more.
+  more."
 projectUrl: https://github.com/Lombiq/Helpful-Extensions
 documentationUrl: https://github.com/Lombiq/Helpful-Extensions
 nuGetPackageId: Lombiq.HelpfulExtensions
