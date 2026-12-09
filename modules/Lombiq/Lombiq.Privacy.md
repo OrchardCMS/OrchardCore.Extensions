@@ -2,8 +2,8 @@
 title: Lombiq Privacy
 slug: Lombiq.Privacy
 description:
-  Data protection and privacy features related to the GDPR: a privacy consent banner, and consent checkboxes for
-  registration, external registration and forms.
+  "Data protection and privacy features related to the GDPR: a privacy consent banner, and consent checkboxes for
+  registration, external registration and forms."
 projectUrl: https://github.com/Lombiq/Orchard-Privacy
 documentationUrl: https://github.com/Lombiq/Orchard-Privacy
 nuGetPackageId: Lombiq.Privacy
