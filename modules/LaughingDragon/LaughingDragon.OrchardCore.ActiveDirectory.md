@@ -1,5 +1,6 @@
 ---
 title: "Tor (Active Directory sign-in)"
+slug: LaughingDragon.OrchardCore.ActiveDirectory
 description: "Active Directory sign-in for Orchard Core over LDAPS. It binds as the signing-in user: no service account and no stored directory password."
 dependencies: ["OrchardCore.Users", "OrchardCore.Roles", "OrchardCore.Users.CustomUserSettings", "OrchardCore.Media"]
 projectUrl: https://github.com/LaughingDragon/Tor-AD-Authentication
@@ -19,6 +20,22 @@ licenses: [MIT]
 versions:
   - 3.0.1
 pubDatetime: 2026-11-25T22:38:18Z
+features:
+  - id: Tor
+    name: Tor
+    description: "Active Directory sign-in on Orchard Core's own login page. Tor binds to the domain controllers as the signing-in user over LDAPS, reads the user's nested group membership with that bind, and signs in only members of the groups named in its group-to-role map, which is empty by default. It manages only the mapped roles, refuses Administrator unless explicitly allowed, throttles failed sign-ins per name and per address, and writes an audit line for every attempt."
+    category: "Security"
+    dependencies:
+      - OrchardCore.Users
+      - OrchardCore.Roles
+  - id: Tor.Account
+    name: Tor Account
+    description: "A self-service account page at /account for users who signed in through Tor. It shows a snapshot of the user's own directory details taken at sign-in, and lets the user change their domain password, domain picture and contact details, each with the current password and a bind as that user, plus a picture used on this site only. No route or form takes a user id, and every write checks the linked SID."
+    category: "Security"
+    dependencies:
+      - Tor
+      - OrchardCore.Users.CustomUserSettings
+      - OrchardCore.Media
 ---
 
 Tor lets Active Directory domain accounts sign in on Orchard Core's own login page. A companion feature, **Tor Account**, gives each signed-in user an account page at `/account` for their own directory details, domain password, domain picture and contact details.
